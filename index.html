@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ballet Flat Archive</title>
+<meta name="claude:search" content="The Ballet Flat Archive is an art-collage website. It opens on a white page with a centered title and a CLICK ME link, then reveals a full-screen collage of overlapping red italic text and photographs of ballet flats as you scroll. Visitors can open pairs and add their own. Red Times italic on white, similar to a scrapbook or zine.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav id="menu" hidden>
+  <a href="#archive" data-go="archive">The archive</a>
+  <a href="#" data-go="add">Add your flats</a>
+  <a href="#" data-go="about">About</a>
+  <small>More sections coming.</small>
+</nav>
+<dialog id="aboutBox"><button class="close">Close ×</button><h2>About</h2><p>The Ballet Flat Archive is an extension of my physical book on the history of ballet flats, with a personal twist: how people really wear and keep their ballet flats, away from trends.</p></dialog>
+<section id="intro"><div><h1>The Ballet Flat Archive</h1><a href="#archive" id="enter">CLICK ME</a></div></section>
+<main id="top">
+<div class="scroll-space" id="archive"><div id="gallery"><button id="openUpload" title="Add a pair">+</button></div></div>
+</main>
+<dialog id="story"><button class="close">Close ×</button><div id="detail"></div></dialog>
+<dialog id="submission"><button class="close">Close ×</button><h2>Upload your flats.</h2><form id="form">
+<label>Photographs<input type="file" name="photos" accept="image/*" multiple required></label>
+<label>Your name<input name="owner" required></label><label>Brand<input name="brand" required></label>
+<label>When did you get them?<input name="date"></label><label>Where did they come from?<input name="place"></label><label>When do you wear them?<input name="wear"></label><label>A memory<textarea name="memory"></textarea></label><button>Add to archive</button><small>Saved in this browser only.</small><p id="message"></p></form></dialog>
+<script src="js/script.js"></script>
+</body></html>
